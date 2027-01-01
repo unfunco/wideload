@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.1.1](https://github.com/unfunco/wideload/compare/v0.1.0...v0.1.1) (2027-01-01)
+
+
+### ⚙️ Continuous integration
+
+* Label PRs on pull_request instead of pull_request_target ([#13](https://github.com/unfunco/wideload/issues/13)) ([ae4eb00](https://github.com/unfunco/wideload/commit/ae4eb009aa3caf3c14cc598e4dcf17f80e7f096d))
+* Standardise Dependabot configuration ([#15](https://github.com/unfunco/wideload/issues/15)) ([eda2f7b](https://github.com/unfunco/wideload/commit/eda2f7bd41d774d6fed3115fe96e1245b79c3b98))
+
+
+### 🧹 Miscellaneous
+
+* Standardise changelog emoji sections ([#11](https://github.com/unfunco/wideload/issues/11)) ([a353e98](https://github.com/unfunco/wideload/commit/a353e98f055593dcac9454107aaca0aad36f3578))
+* Upgrade unfunco/meta workflows to v0.4.2 ([#14](https://github.com/unfunco/wideload/issues/14)) ([ecea478](https://github.com/unfunco/wideload/commit/ecea478d18f5c9e799c9d1f7292b1ff06575a9bd))
+
 ## 0.1.0 (2026-11-15)
 
 
